@@ -4,7 +4,7 @@ import { siteConfig, whatsappInquiryLink } from "@/lib/site";
 
 export function Hero() {
   return (
-    <section className="relative min-h-[92vh] overflow-hidden bg-espresso">
+    <section className="relative min-h-[100svh] overflow-hidden bg-espresso">
       <Image
         src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=1920&q=85"
         alt="Luxury living room with designer sofa and warm natural light"
@@ -14,9 +14,23 @@ export function Hero() {
         sizes="100vw"
       />
       <div className="absolute inset-0 bg-gradient-to-r from-espresso/90 via-espresso/55 to-espresso/25" />
-      <div className="absolute inset-0 bg-gradient-to-t from-espresso/60 via-transparent to-espresso/20" />
+      <div className="absolute inset-0 bg-gradient-to-t from-espresso/60 via-transparent to-espresso/30" />
 
-      <div className="relative mx-auto flex min-h-[92vh] max-w-7xl flex-col justify-end px-5 pb-20 pt-36 md:px-8 md:pb-28 lg:justify-center lg:pb-24">
+      <div className="absolute inset-x-0 top-[4.75rem] z-10 border-b border-gold/30 bg-espresso/70 py-2.5 text-center text-xs font-medium tracking-wide text-cream backdrop-blur-sm md:text-sm">
+        <span className="text-gold">Live at PLFE 2026</span>
+        <span className="mx-2 hidden text-sand/50 sm:inline">|</span>
+        <span className="block sm:inline">{siteConfig.expo.dates}</span>
+        <span className="mx-2 hidden text-sand/50 sm:inline">·</span>
+        <span className="block sm:inline">{siteConfig.expo.venue}</span>
+        <Link
+          href="/#contact"
+          className="ml-0 mt-1 block text-gold underline-offset-2 hover:underline sm:ml-3 sm:mt-0 sm:inline"
+        >
+          Book a showroom visit →
+        </Link>
+      </div>
+
+      <div className="relative mx-auto flex min-h-[100svh] max-w-7xl flex-col justify-end px-5 pb-20 pt-40 md:px-8 md:pb-28 lg:justify-center lg:pb-24 lg:pt-36">
         <div className="max-w-2xl lg:max-w-3xl">
           <p className="animate-fade-up mb-4 text-xs font-medium uppercase tracking-[0.3em] text-gold">
             {siteConfig.tagline}

@@ -90,7 +90,7 @@ export const products: Product[] = [
     description:
       "The Milano sectional balances architectural lines with sink-in comfort. Each module is bench-made in our Lahore atelier with kiln-dried hardwood, eight-way hand-tied suspension, and removable slipcovers in Belgian washed linen. Configurable for left or right chaise layouts.",
     image:
-      "https://images.unsplash.com/photo-1493663284031-b7e00a31000b?w=1200&q=80",
+      "https://images.unsplash.com/photo-1540574163026-d643ea20ade2?w=1200&q=80",
     gallery: [
       "https://images.unsplash.com/photo-1555041469-a586c61e9bc0?w=1200&q=80",
       "https://images.unsplash.com/photo-1540574163026-d643ea20ade2?w=1200&q=80",

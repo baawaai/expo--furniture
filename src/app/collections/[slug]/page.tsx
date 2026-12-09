@@ -46,17 +46,17 @@ export default async function CollectionPage({ params }: CollectionPageProps) {
 
   return (
     <div className="bg-cream">
-      <div className="relative h-[45vh] min-h-[320px] overflow-hidden bg-espresso md:h-[50vh]">
+      <div className="relative min-h-[min(50vh,520px)] overflow-hidden bg-espresso">
         <Image
           src={category.image}
           alt={category.name}
           fill
           priority
-          className="object-cover opacity-80"
+          className="object-cover opacity-85"
           sizes="100vw"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-espresso/90 via-espresso/40 to-espresso/30" />
-        <div className="relative mx-auto flex h-full max-w-7xl flex-col justify-end px-5 pb-12 pt-28 md:px-8 md:pb-16">
+        <div className="absolute inset-0 bg-gradient-to-t from-espresso/90 via-espresso/45 to-espresso/35" />
+        <div className="relative mx-auto flex min-h-[min(50vh,520px)] max-w-7xl flex-col justify-end px-5 pb-12 pt-28 md:px-8 md:pb-16 md:pt-32">
           <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold">
             Collection
           </p>

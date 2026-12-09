@@ -36,7 +36,7 @@ export const categories: Category[] = [
     description:
       "Hand-upholstered silhouettes in Italian linen, bouclé, and full-grain leather.",
     image:
-      "https://images.unsplash.com/photo-1555041469-a586c61e9bc0?w=1200&q=80",
+      "https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg?auto=compress&cs=tinysrgb&w=1200&h=1500&fit=crop",
   },
   {
     slug: "beds",
@@ -44,7 +44,7 @@ export const categories: Category[] = [
     description:
       "Master suites with solid walnut frames, upholstered headboards, and integrated storage.",
     image:
-      "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=1200&q=80",
+      "https://images.pexels.com/photos/1648776/pexels-photo-1648776.jpeg?auto=compress&cs=tinysrgb&w=1200&h=1500&fit=crop",
   },
   {
     slug: "dining-tables",
@@ -52,7 +52,7 @@ export const categories: Category[] = [
     description:
       "Statement dining tables in reclaimed teak, marble inlay, and brushed brass accents.",
     image:
-      "https://images.unsplash.com/photo-1617806118233-18e1de247200?w=1200&q=80",
+      "https://images.pexels.com/photos/1080721/pexels-photo-1080721.jpeg?auto=compress&cs=tinysrgb&w=1200&h=1500&fit=crop",
   },
   {
     slug: "chairs",
@@ -60,7 +60,7 @@ export const categories: Category[] = [
     description:
       "Sculptural dining chairs, accent armchairs, and lounge seating for every room.",
     image:
-      "https://images.unsplash.com/photo-1580480055273-228ff5388ef8?w=1200&q=80",
+      "https://images.pexels.com/photos/276724/pexels-photo-276724.jpeg?auto=compress&cs=tinysrgb&w=1200&h=1500&fit=crop",
   },
   {
     slug: "office-furniture",
@@ -68,7 +68,7 @@ export const categories: Category[] = [
     description:
       "Executive desks, ergonomic seating, and meeting-room collections for modern workplaces.",
     image:
-      "https://images.unsplash.com/photo-1497366216548-37526070297c?w=1200&q=80",
+      "https://images.pexels.com/photos/1497307/pexels-photo-1497307.jpeg?auto=compress&cs=tinysrgb&w=1200&h=1500&fit=crop",
   },
   {
     slug: "home-decor",
@@ -76,7 +76,7 @@ export const categories: Category[] = [
     description:
       "Mirrors, lighting, rugs, and curated accessories to complete your interiors.",
     image:
-      "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=1200&q=80",
+      "https://images.pexels.com/photos/1457842/pexels-photo-1457842.jpeg?auto=compress&cs=tinysrgb&w=1200&h=1500&fit=crop",
   },
 ];
 
@@ -90,11 +90,11 @@ export const products: Product[] = [
     description:
       "The Milano sectional balances architectural lines with sink-in comfort. Each module is bench-made in our Lahore atelier with kiln-dried hardwood, eight-way hand-tied suspension, and removable slipcovers in Belgian washed linen. Configurable for left or right chaise layouts.",
     image:
-      "https://images.unsplash.com/photo-1540574163026-d643ea20ade2?w=1200&q=80",
+      "https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg?auto=compress&cs=tinysrgb&w=1200&h=1500&fit=crop",
     gallery: [
-      "https://images.unsplash.com/photo-1555041469-a586c61e9bc0?w=1200&q=80",
-      "https://images.unsplash.com/photo-1540574163026-d643ea20ade2?w=1200&q=80",
-      "https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?w=1200&q=80",
+      "https://images.pexels.com/photos/1866149/pexels-photo-1866149.jpeg?auto=compress&cs=tinysrgb&w=1200&h=1200&fit=crop",
+      "https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?auto=format&fit=crop&w=1200&q=80",
+      "https://images.pexels.com/photos/276583/pexels-photo-276583.jpeg?auto=compress&cs=tinysrgb&w=1200&h=1200&fit=crop",
     ],
     materials: ["Belgian linen", "Solid oak base", "High-resilience foam"],
     dimensions: "320 × 180 × 85 cm (configurable)",

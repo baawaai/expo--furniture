@@ -11,6 +11,15 @@
   --gold: #b8956b;
   --gold-muted: #a08060;
   --warm-white: #fcfbf9;
+  --site-header-height: 4.5rem;
+  --site-header-gap: 1rem;
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --site-header-height: 5.25rem;
+    --site-header-gap: 1.25rem;
+  }
 }
 
 @theme inline {

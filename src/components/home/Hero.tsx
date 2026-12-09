@@ -16,21 +16,41 @@ export function Hero() {
       <div className="absolute inset-0 bg-gradient-to-r from-espresso/90 via-espresso/55 to-espresso/25" />
       <div className="absolute inset-0 bg-gradient-to-t from-espresso/60 via-transparent to-espresso/30" />
 
-      <div className="absolute inset-x-0 top-[4.75rem] z-10 border-b border-gold/30 bg-espresso/70 py-2.5 text-center text-xs font-medium tracking-wide text-cream backdrop-blur-sm md:text-sm">
-        <span className="text-gold">Live at PLFE 2026</span>
-        <span className="mx-2 hidden text-sand/50 sm:inline">|</span>
-        <span className="block sm:inline">{siteConfig.expo.dates}</span>
-        <span className="mx-2 hidden text-sand/50 sm:inline">·</span>
-        <span className="block sm:inline">{siteConfig.expo.venue}</span>
-        <Link
-          href="/#contact"
-          className="ml-0 mt-1 block text-gold underline-offset-2 hover:underline sm:ml-3 sm:mt-0 sm:inline"
-        >
-          Book a showroom visit →
-        </Link>
+      <div
+        className="relative z-20 px-5 md:px-8"
+        style={{
+          paddingTop:
+            "calc(var(--site-header-height) + var(--site-header-gap))",
+        }}
+      >
+        <div className="mx-auto max-w-7xl border border-gold/30 bg-espresso/75 px-4 py-3 backdrop-blur-sm md:px-6 md:py-3.5">
+          <div className="flex flex-col items-center justify-center gap-2 text-center text-xs font-medium tracking-wide text-cream sm:flex-row sm:flex-wrap sm:gap-x-4 sm:gap-y-2 md:text-sm">
+            <span className="text-gold">Live at PLFE 2026</span>
+            <span
+              className="hidden h-3.5 w-px shrink-0 bg-sand/40 sm:block"
+              aria-hidden
+            />
+            <span>{siteConfig.expo.dates}</span>
+            <span
+              className="hidden h-3.5 w-px shrink-0 bg-sand/40 sm:block"
+              aria-hidden
+            />
+            <span>{siteConfig.expo.venue}</span>
+            <span
+              className="hidden h-3.5 w-px shrink-0 bg-sand/40 md:block"
+              aria-hidden
+            />
+            <Link
+              href="/#contact"
+              className="text-gold underline-offset-4 transition hover:underline"
+            >
+              Book a showroom visit →
+            </Link>
+          </div>
+        </div>
       </div>
 
-      <div className="relative mx-auto flex min-h-[100svh] max-w-7xl flex-col justify-end px-5 pb-20 pt-40 md:px-8 md:pb-28 lg:justify-center lg:pb-24 lg:pt-36">
+      <div className="relative mx-auto flex min-h-[calc(100svh-var(--site-header-height)-8rem)] max-w-7xl flex-col justify-end px-5 pb-20 pt-8 md:px-8 md:pb-28 lg:justify-center lg:pb-24 lg:pt-12">
         <div className="max-w-2xl lg:max-w-3xl">
           <p className="animate-fade-up mb-4 text-xs font-medium uppercase tracking-[0.3em] text-gold">
             {siteConfig.tagline}
